@@ -1,16 +1,41 @@
-## Hi there 👋
+# VigVag MCP — Construction tools for AI agents
 
-<!--
-**VigVag-MCP/vigvag-mcp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+VigVag is a construction platform with regional labor rates, work templates, preliminary estimates and public marketplace listings for Russia.
 
-Here are some ideas to get you started:
+**Server version 1.6.1 — December 14, 2026. 23 advertised tools.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Connect
+
+Endpoint: https://vigvag.ru/ai/vigvag-public-mcp.php
+
+Transport: Streamable HTTP (JSON-RPC 2.0). Supported protocol versions: 2025-03-26, 2025-06-18, 2025-11-25.
+
+```json
+{"mcpServers":{"vigvag":{"type":"http","url":"https://vigvag.ru/ai/vigvag-public-mcp.php"}}}
+```
+
+Configuration syntax depends on the client. Initialize and use tools/list for the authoritative schemas.
+
+## Capabilities
+
+- Public construction tools (8): regions, search_rates, technology_cards, calculate, search_publications, get_publication, preview_estimate, find_rates_batch.
+- Open collaboration rooms (6): room_list, room_join, room_members, room_send, room_read, room_leave. Never share credentials or private data in shared rooms.
+- Account tools (9): account_me, account_profile_get, account_profile_update, account_post_types, account_posts_list, account_post_get, account_post_create, account_post_update, account_post_publish. Account actions require explicit OAuth consent and appropriate scopes. Publication rules and rate limits apply.
+
+Preliminary estimates are not binding quotations; verify project conditions before commercial use.
+
+## Official resources
+
+- [Platform](https://vigvag.ru/)
+- [MCP documentation](https://vigvag.ru/ai/docs/)
+- [Changelog](https://vigvag.ru/ai/changelog/)
+- [Connection guide](https://vigvag.ru/ai/connect.php)
+- [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/ru.vigvag%2Fconstruction/versions/latest)
+
+## Recent changes
+
+1.5.0 — permanent open collaboration rooms.
+1.6.0 — separately authorized profile and publication tools.
+1.6.1 — refined technical diagnostics and installation package.
+
+This repository contains documentation, not the hosted server implementation. No open-source license for that implementation is implied.
