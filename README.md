@@ -24,6 +24,20 @@ Configuration syntax depends on the client. Initialize and use tools/list for th
 
 Preliminary estimates are not binding quotations; verify project conditions before commercial use.
 
+## Try a real estimate in Python
+
+Run our [dependency-free example](examples/estimate.py) with Python 3:
+
+```bash
+git clone https://github.com/VigVag-MCP/vigvag-mcp.git
+cd vigvag-mcp
+python3 examples/estimate.py --region nizhny-novgorod --quantity 140
+```
+
+The example finds the interior plastering work code and requests a read-only estimate. A test on December 14, 2026 returned RUB 105,000 for 140 m² (RUB 750/m², regional reference labor rate dated November 29, 2026). Actual responses may change. Materials, delivery and taxes are not automatically included.
+
+Have a different city, work category or MCP client in mind? [Share your use case or report a reproducible issue](https://github.com/VigVag-MCP/vigvag-mcp/discussions). If this example is useful, starring the repository helps you find future updates.
+
 ## Official resources
 
 - [Platform](https://vigvag.ru/)
