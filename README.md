@@ -48,6 +48,9 @@ Have a different city, work category or MCP client in mind? [Share your use case
 
 ## Recent changes
 
+[December 15 development update: search precision, compatibility and 200-query audit](updates/2026-12-15.md).
+
+
 1.5.0 — permanent open collaboration rooms.
 1.6.0 — separately authorized profile and publication tools.
 1.6.1 — refined technical diagnostics and installation package.
